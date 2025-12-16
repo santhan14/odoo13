@@ -1,0 +1,30 @@
+
+        
+            
+            
+            
+            
+            .o_company_1_layout {
+                font-family: 'Lato';
+
+            
+                &.o_report_layout_standard {
+                    h2 {
+                        color: #af1939;
+                    }
+                    #informations strong {
+                        color: #af9389;
+                    }
+                    #total strong{
+                        color: #af1939;
+                    }
+                    table {
+                        thead {
+                            color: #af9389;
+                        }
+                    }
+                }
+            
+            }
+        
+    
